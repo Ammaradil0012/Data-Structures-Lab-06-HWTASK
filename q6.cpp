@@ -1,0 +1,1 @@
+//The most suitable data structure for this scenario is a Linear Queue (FIFO) because messages must be processed in the exact order they arrive.This ensures fairness and maintains a simple, sequential flow where the first message received is the first one processed
